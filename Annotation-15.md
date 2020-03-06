@@ -1,0 +1,22 @@
+# #15
+
+> _Authors of qualitative appendices should describe their selection of sources, methodological and analytical choices, and hypotheses tested (including ones that were rejected). They should also aim at exposing readers to the raw data – documents, recorded interviews, and other sources or parts of them – that led to their conclusions, insofar as these materials can be legally and ethically shared._
+
+Ideally, every appendix in the qualitative domain should provide direct access from the article to all documents, recorded interviews, and other sources that led the authors to their conclusions. Additionally, if it does not appear in the article itself, the researcher should offer his or her reasoning for any conclusions and the tools that she or he used to reject alternative interpretations. Of course, such perfect replicability is usually impossible in qualitative or quantitative studies. [As even the most enthusiastic adherents of research transparency concede](https://doi.org/10.1080/09636412.2014.970846), transparency requirements always "defer to intellectual property, human subject, and logistical constraints" (Moravcsik 2014, 686). &nbsp;
+
+The legal scholar Steven Lubet offers creative advice on how to deal with such limitations in the conclusion of [*Interrogating Ethnography: Why Evidence Matters*](https://books.google.com/books?id=6MQ2DwAAQBAJ&lpg=PP1&pg=PP1#v=onepage&q&f=false), his 2018 book on the recent replication crisis in ethnography. Computer-Assisted Qualitative Data Analysis Software (CAQDAS) such as [*NVivo*](https://www.qsrinternational.com/nvivo/home) also produce output files that can be shared in online appendices. &nbsp;  
+
+In quantitative research, the main text document of the appendix should serve as a detailed roadmap of the entire research process, from the choice of a research method to the analysis and interpretation of the results. This document would offer a level of detail that is not possible within the corresponding section of the article itself, yet imperative for replication purposes. Among other things, the document should include a discussion explaining the choice of methods, a detailed description of the research population, and preliminary analytical steps that the researchers have conducted but do not merit inclusion in the article itself. &nbsp;
+
+The other essential parts of the appendix of a quantitative article are the database, codebook, and analytical script. The script (or syntax) refers to the code lines that represent each step of data preparation and analysis. Researchers who prefer graphical user interface (GUI) based software, such as the proprietary [*SPSS*](https://www.ibm.com/analytics/spss-statistics-software) or the free [*PSPP*](https://www.gnu.org/software/pspp/), should save the automatically generated syntax that the software produces in the background. In command-line interface (CLI) software like [*R*](https://www.r-project.org/), the script file represents an aggregation of all commands entered by the investigator.
+
+
+***
+
+### Go to Annotation:
+
+[#1](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-1) [#2](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-2) [#3](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-3) [#4](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-4) [#5](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-5) [#6](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-6) [#7](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-7) [#8](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-8) [#9](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-9) [#10](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-10) [#11](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-11) [#12](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-12) [#13](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-13) [#14](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-14) [#15](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-15) [#16](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-16) [#17](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-17) [#18](https://github.com/jonathan-grossman/Appendices/wiki/Annotation-18)
+
+[Download all the annotations as a PDF file](https://github.com/jonathan-grossman/Appendices/blob/master/Online_Annotations.pdf)
+
+***
